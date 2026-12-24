@@ -15,6 +15,15 @@ The project includes an interactive **Streamlit web application** and a **Docker
 - 🌐 **[Streamlit Web App](https://mynewapp-sentiment-analysis.streamlit.app/)**
 - ⚡ **[FastAPI Swagger UI](https://rnn-sentiment-fastapi-docker.onrender.com/docs)**
 - 💻 **[GitHub Repository](https://github.com/BuddhaOsho/RNN-Sentiment-Analysis-FastAPI-Docker)**
+- ## 📸 Application Screenshots
+
+### 🎨 Streamlit Web Application
+
+![Streamlit Sentiment Analysis](screenshots/streamlit.png)
+
+### ⚡ FastAPI REST API
+
+![FastAPI Sentiment Prediction](screenshots/fastapi.png)
 
 ## ✨ Features
 
