@@ -54,15 +54,22 @@ The project includes an interactive **Streamlit web application** and a **Docker
 RNN-Sentiment-Analysis-FastAPI-Docker/
 │
 ├── app/
-│   └── main.py
+│   └── main.py                  # FastAPI backend
+│
 ├── streamlit_app/
-│   └── app.py
+│   └── app.py                   # Streamlit web application
+│
 ├── models/
-│   ├── rnn_model.h5
-│   └── tokenizer.pkl
-├── Dockerfile
-├── requirements.txt
-└── README.md
+│   ├── rnn_model.h5             # Trained RNN model
+│   └── tokenizer.pkl            # Saved tokenizer
+│
+├── screenshots/
+│   ├── streamlit.png            # Streamlit application screenshot
+│   └── fastapi.png              # FastAPI prediction screenshot
+│
+├── Dockerfile                   # Docker configuration
+├── requirements.txt             # Python dependencies
+└── README.md                    # Project documentation
 ```
 
 ## ⚙️ Installation
