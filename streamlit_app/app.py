@@ -4,13 +4,26 @@ import pickle
 from tensorflow.keras.models import load_model
 from tensorflow.keras.preprocessing.sequence import pad_sequences
 import numpy as np
+from pathlib import Path
 
-#load model
-model = load_model("model.h5")
+# Get project root directory
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+# Model path
+MODEL_PATH = BASE_DIR / "models" / "rnn_model.h5"
+
+#Tokenizer path
+
+TOKENIZER_PATH = BASE_DIR / "models" / "tokenizer.pkl"
+
+# Load model
+model = load_model(MODEL_PATH)
+
+
 
 #load tokenizer 
 
-with open("tokenizer.pkl","rb") as file:
+with open(TOKENIZER_PATH,"rb") as file:
    tokenizer= pickle.load(file)
 
 st.title("Twitter Tweets Sentiment Analysis")
