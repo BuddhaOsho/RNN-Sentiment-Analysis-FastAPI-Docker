@@ -56,6 +56,7 @@ def predict_sentiment(request:SentimentRequest):
         #pad sequences
         padded_sequences= pad_sequences(
             sequences,
+            padding="pre
             maxlen= MAX_LENGTH)
 
         #Generate Prediction
